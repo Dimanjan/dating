@@ -1,0 +1,461 @@
+🎯 MARRIAGE PLATFORM - QUICK LOGIN REFERENCE
+==================================================
+
+🔑 PASSWORD FOR ALL ACCOUNTS: testpass123
+
+🌐 APPLICATION URLs:
+   Frontend: http://localhost:3000
+   Backend:  http://localhost:8000
+   Admin:    http://localhost:8000/admin
+
+👩 FOREIGN WOMEN ACCOUNTS:
+------------------------------
+Email: angela.williams11@example.com
+Username: angela_williams11
+Password: testpass123
+
+Email: ashley.thomas34@example.com
+Username: ashley_thomas34
+Password: testpass123
+
+Email: betty.rivera54@example.com
+Username: betty_rivera54
+Password: testpass123
+
+Email: carol.jones55@example.com
+Username: carol_jones55
+Password: testpass123
+
+Email: cheryl.rivera38@example.com
+Username: cheryl_rivera38
+Password: testpass123
+
+Email: christine.campbell26@example.com
+Username: christine_campbell26
+Password: testpass123
+
+Email: diane.williams23@example.com
+Username: diane_williams23
+Password: testpass123
+
+Email: donna.campbell25@example.com
+Username: donna_campbell25
+Password: testpass123
+
+Email: donna.hall33@example.com
+Username: donna_hall33
+Password: testpass123
+
+Email: donna.rodriguez57@example.com
+Username: donna_rodriguez57
+Password: testpass123
+
+Email: dorothy.hill4@example.com
+Username: dorothy_hill4
+Password: testpass123
+
+Email: elizabeth.campbell28@example.com
+Username: elizabeth_campbell28
+Password: testpass123
+
+Email: elizabeth.carter19@example.com
+Username: elizabeth_carter19
+Password: testpass123
+
+Email: emily.brown27@example.com
+Username: emily_brown27
+Password: testpass123
+
+Email: emily.gonzalez50@example.com
+Username: emily_gonzalez50
+Password: testpass123
+
+Email: emma.allen35@example.com
+Username: emma_allen35
+Password: testpass123
+
+Email: emma.flores30@example.com
+Username: emma_flores30
+Password: testpass123
+
+Email: gloria.baker45@example.com
+Username: gloria_baker45
+Password: testpass123
+
+Email: gloria.campbell42@example.com
+Username: gloria_campbell42
+Password: testpass123
+
+Email: gloria.nguyen9@example.com
+Username: gloria_nguyen9
+Password: testpass123
+
+Email: helen.nelson60@example.com
+Username: helen_nelson60
+Password: testpass123
+
+Email: helen.walker43@example.com
+Username: helen_walker43
+Password: testpass123
+
+Email: janice.lewis31@example.com
+Username: janice_lewis31
+Password: testpass123
+
+Email: janice.robinson22@example.com
+Username: janice_robinson22
+Password: testpass123
+
+Email: jean.davis18@example.com
+Username: jean_davis18
+Password: testpass123
+
+Email: jean.mitchell17@example.com
+Username: jean_mitchell17
+Password: testpass123
+
+Email: jessica.martin52@example.com
+Username: jessica_martin52
+Password: testpass123
+
+Email: joan.torres8@example.com
+Username: joan_torres8
+Password: testpass123
+
+Email: joyce.sanchez40@example.com
+Username: joyce_sanchez40
+Password: testpass123
+
+Email: joyce.williams15@example.com
+Username: joyce_williams15
+Password: testpass123
+
+Email: judy.wilson2@example.com
+Username: judy_wilson2
+Password: testpass123
+
+Email: karen.perez6@example.com
+Username: karen_perez6
+Password: testpass123
+
+Email: katherine.harris14@example.com
+Username: katherine_harris14
+Password: testpass123
+
+Email: katherine.mitchell29@example.com
+Username: katherine_mitchell29
+Password: testpass123
+
+Email: kimberly.lewis24@example.com
+Username: kimberly_lewis24
+Password: testpass123
+
+Email: kimberly.rodriguez51@example.com
+Username: kimberly_rodriguez51
+Password: testpass123
+
+Email: maria.davis53@example.com
+Username: maria_davis53
+Password: testpass123
+
+Email: maria.moore44@example.com
+Username: maria_moore44
+Password: testpass123
+
+Email: marie.lee16@example.com
+Username: marie_lee16
+Password: testpass123
+
+Email: marie.nguyen7@example.com
+Username: marie_nguyen7
+Password: testpass123
+
+Email: martha.scott32@example.com
+Username: martha_scott32
+Password: testpass123
+
+Email: martha.walker3@example.com
+Username: martha_walker3
+Password: testpass123
+
+Email: martha.williams36@example.com
+Username: martha_williams36
+Password: testpass123
+
+Email: nicole.lee1@example.com
+Username: nicole_lee1
+Password: testpass123
+
+Email: nicole.perez20@example.com
+Username: nicole_perez20
+Password: testpass123
+
+Email: paula.johnson13@example.com
+Username: paula_johnson13
+Password: testpass123
+
+Email: rachel.nguyen41@example.com
+Username: rachel_nguyen41
+Password: testpass123
+
+Email: rose.lewis58@example.com
+Username: rose_lewis58
+Password: testpass123
+
+Email: ruth.king48@example.com
+Username: ruth_king48
+Password: testpass123
+
+Email: sarah.hernandez5@example.com
+Username: sarah_hernandez5
+Password: testpass123
+
+Email: sharon.anderson56@example.com
+Username: sharon_anderson56
+Password: testpass123
+
+Email: sharon.gonzalez21@example.com
+Username: sharon_gonzalez21
+Password: testpass123
+
+Email: susan.lee59@example.com
+Username: susan_lee59
+Password: testpass123
+
+Email: susan.white49@example.com
+Username: susan_white49
+Password: testpass123
+
+Email: test@example.com
+Username: testuser
+Password: testpass123
+
+Email: virginia.lewis37@example.com
+Username: virginia_lewis37
+Password: testpass123
+
+Email: virginia.nguyen47@example.com
+Username: virginia_nguyen47
+Password: testpass123
+
+👨 NEPALESE MEN ACCOUNTS:
+------------------------------
+Email: amit.bajracharya19@nepal.com
+Username: amit_bajracharya19
+Password: testpass123
+
+Email: arjun.khatri2@nepal.com
+Username: arjun_khatri2
+Password: testpass123
+
+Email: arjun.koirala24@nepal.com
+Username: arjun_koirala24
+Password: testpass123
+
+Email: bikash.khatri30@nepal.com
+Username: bikash_khatri30
+Password: testpass123
+
+Email: bikash.shrestha20@nepal.com
+Username: bikash_shrestha20
+Password: testpass123
+
+Email: bikram.basnet6@nepal.com
+Username: bikram_basnet6
+Password: testpass123
+
+Email: bikram.koirala25@nepal.com
+Username: bikram_koirala25
+Password: testpass123
+
+Email: bikram.pradhan14@nepal.com
+Username: bikram_pradhan14
+Password: testpass123
+
+Email: bishal.bhandari42@nepal.com
+Username: bishal_bhandari42
+Password: testpass123
+
+Email: bishal.bhatta37@nepal.com
+Username: bishal_bhatta37
+Password: testpass123
+
+Email: govinda.adhikari28@nepal.com
+Username: govinda_adhikari28
+Password: testpass123
+
+Email: hari.regmi3@nepal.com
+Username: hari_regmi3
+Password: testpass123
+
+Email: hari.sherpa49@nepal.com
+Username: hari_sherpa49
+Password: testpass123
+
+Email: keshav.manandhar36@nepal.com
+Username: keshav_manandhar36
+Password: testpass123
+
+Email: keshav.sharma23@nepal.com
+Username: keshav_sharma23
+Password: testpass123
+
+Email: krishna.rai12@nepal.com
+Username: krishna_rai12
+Password: testpass123
+
+Email: manoj.bhandari43@nepal.com
+Username: manoj_bhandari43
+Password: testpass123
+
+Email: manoj.rana40@nepal.com
+Username: manoj_rana40
+Password: testpass123
+
+Email: nabin.bajracharya46@nepal.com
+Username: nabin_bajracharya46
+Password: testpass123
+
+Email: nabin.bhandari41@nepal.com
+Username: nabin_bhandari41
+Password: testpass123
+
+Email: nabin.brahmin11@nepal.com
+Username: nabin_brahmin11
+Password: testpass123
+
+Email: narayan.tuladhar34@nepal.com
+Username: narayan_tuladhar34
+Password: testpass123
+
+Email: narayan.tuladhar35@nepal.com
+Username: narayan_tuladhar35
+Password: testpass123
+
+Email: niraj.chhetri29@nepal.com
+Username: niraj_chhetri29
+Password: testpass123
+
+Email: niraj.maharjan45@nepal.com
+Username: niraj_maharjan45
+Password: testpass123
+
+Email: nischal.ghimire4@nepal.com
+Username: nischal_ghimire4
+Password: testpass123
+
+Email: nischal.tuladhar32@nepal.com
+Username: nischal_tuladhar32
+Password: testpass123
+
+Email: prakash.kafle38@nepal.com
+Username: prakash_kafle38
+Password: testpass123
+
+Email: prakash.malla15@nepal.com
+Username: prakash_malla15
+Password: testpass123
+
+Email: prakash.manandhar26@nepal.com
+Username: prakash_manandhar26
+Password: testpass123
+
+Email: prakash.nepal21@nepal.com
+Username: prakash_nepal21
+Password: testpass123
+
+Email: prakash.tamang50@nepal.com
+Username: prakash_tamang50
+Password: testpass123
+
+Email: pramod.bista47@nepal.com
+Username: pramod_bista47
+Password: testpass123
+
+Email: rabin.basnet33@nepal.com
+Username: rabin_basnet33
+Password: testpass123
+
+Email: rabin.ghimire7@nepal.com
+Username: rabin_ghimire7
+Password: testpass123
+
+Email: rabin.regmi17@nepal.com
+Username: rabin_regmi17
+Password: testpass123
+
+Email: ramesh.dahal22@nepal.com
+Username: ramesh_dahal22
+Password: testpass123
+
+Email: ramesh.dhakal1@nepal.com
+Username: ramesh_dhakal1
+Password: testpass123
+
+Email: ramesh.ghimire31@nepal.com
+Username: ramesh_ghimire31
+Password: testpass123
+
+Email: rohit.bhandari9@nepal.com
+Username: rohit_bhandari9
+Password: testpass123
+
+Email: rohit.gautam16@nepal.com
+Username: rohit_gautam16
+Password: testpass123
+
+Email: rohit.koirala18@nepal.com
+Username: rohit_koirala18
+Password: testpass123
+
+Email: sagar.karki5@nepal.com
+Username: sagar_karki5
+Password: testpass123
+
+Email: siddhartha.ghimire10@nepal.com
+Username: siddhartha_ghimire10
+Password: testpass123
+
+Email: siddhartha.rai39@nepal.com
+Username: siddhartha_rai39
+Password: testpass123
+
+Email: siddhartha.tuladhar48@nepal.com
+Username: siddhartha_tuladhar48
+Password: testpass123
+
+Email: suman.bhattarai13@nepal.com
+Username: suman_bhattarai13
+Password: testpass123
+
+Email: suman.khatiwada27@nepal.com
+Username: suman_khatiwada27
+Password: testpass123
+
+Email: vikash.brahmin8@nepal.com
+Username: vikash_brahmin8
+Password: testpass123
+
+Email: vikash.gautam44@nepal.com
+Username: vikash_gautam44
+Password: testpass123
+
+🎯 QUICK TEST SCENARIOS:
+------------------------------
+1. Login as foreign woman → See Nepalese men profiles
+2. Login as Nepalese man → See foreign women profiles
+3. Test profile management features
+4. Test matching and messaging system
+5. Test photo upload and gallery
+6. Test search and filtering
+
+📱 POPULAR TEST ACCOUNTS:
+------------------------------
+Foreign Woman: sarah.smith1@example.com / testpass123
+Nepalese Man:  raj.sharma1@nepal.com / testpass123
+
+🔧 ADMIN ACCESS:
+------------------------------
+URL: http://localhost:8000/admin
+Username: admin
+Password: admin123
